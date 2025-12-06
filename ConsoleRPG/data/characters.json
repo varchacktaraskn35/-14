@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "Тарас",
+    "class_name": "Бард",
+    "level": 2,
+    "health": 100,
+    "description": "Крутий мужик",
+    "sprite_path": "потім"
+  },
+  {
+    "id": 2,
+    "name": "albedo",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 3,
+    "name": "alhaitham",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 4,
+    "name": "aloy",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 5,
+    "name": "amber",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 6,
+    "name": "arataki-itto",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 7,
+    "name": "arlecchino",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 8,
+    "name": "ayaka",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 9,
+    "name": "ayato",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 10,
+    "name": "baizhu",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 11,
+    "name": "barbara",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 12,
+    "name": "beidou",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 13,
+    "name": "bennett",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 14,
+    "name": "candace",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 15,
+    "name": "charlotte",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 16,
+    "name": "chevreuse",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 17,
+    "name": "chiori",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 18,
+    "name": "chongyun",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 19,
+    "name": "clorinde",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 20,
+    "name": "collei",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  },
+  {
+    "id": 21,
+    "name": "cyno",
+    "class_name": "Unknown",
+    "level": 1,
+    "health": 100,
+    "description": "",
+    "sprite_path": ""
+  }
+]
